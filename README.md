@@ -19,4 +19,4 @@ I am a passionate software developer and university student specializing in cros
 When I'm not deep in VS Code, you can usually find me hitting the gym (always chasing the perfect form on those high-to-low cable pulls), catching up on *Baki* or *Hunter x Hunter*, or grinding out sessions in *WWM, Wuthering Waves* and *League of Legends*.
 
 📫 **Let's Connect:**
-[https://x.com/kurocancer]
+[[Linkedin](https://www.linkedin.com/in/kurocancer/)]

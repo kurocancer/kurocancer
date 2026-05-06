@@ -1,4 +1,4 @@
-# Hi there 👋 I'm Kurocancer
+# Hi there 👋 I'm Kuro
 
 I am a passionate software developer and university student specializing in cross-platform mobile architecture and backend integrations. I love turning complex problems into clean, usable applications. And also, training AI models.
 

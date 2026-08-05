@@ -1,22 +1,8 @@
-# Hi there 👋 I'm Kuro
+# Hi, I'm Kuro 👋
 
-I am a passionate software developer and university student specializing in cross-platform mobile architecture and backend integrations. I love turning complex problems into clean, usable applications. And also, training AI models.
+I'm a uni student and mobile dev who genuinely enjoys figuring out cross-platform architecture and backend integrations. I spend most of my time building out apps, messing around with custom SDKs, and occasionally training AI models.
 
-🏆 **Recent Milestones:**
-* Proud participant in the **Google Solution Challenge 2026**.
-* Earned the official Hack2skill/Google Digital Badge for building the **Callminder** prototype!
-
-🛠️ **My Tech Stack:**
-* **Mobile & Frameworks:** Flutter, Dart
-* **Backend:** Firebase (Auth, Firestore)
-* **Architecture:** Discord.js, Node.js
-* **Creative Tools:** DaVinci Resolve, Pixlr
-
-🚀 **Currently Working On:**
-* Flutter SDKs/Plugins
-  
-⚡ **Beyond the Screen:**
-When I'm not deep in VS Code, you can usually find me hitting the gym (always chasing the perfect form on those high-to-low cable pulls), catching up on *Baki* or *Hunter x Hunter*, or grinding out sessions in *WWM, Wuthering Waves* and *League of Legends*.
+When I'm not staring at my IDE, I'm usually at the gym trying to perfect my form on high-to-low rear delt flys. Otherwise, you can probably catch me watching Baki or Hunter x Hunter, or grinding out sessions in Where Winds Meet, Wuthering Waves, and League of Legends.
 
 📫 **Let's Connect:**
 [[Linkedin](https://www.linkedin.com/in/kurocancer/)]

@@ -1,7 +1,5 @@
 <div align="center">
 
-<!-- NEON HEADER BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6a0dad,100:ff007f&height=200&section=header&text=KUROCANCER&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Forging%20Code%20%26%20Breaking%20Systems%20in%20Midgard&descAlignY=62&descSize=18" width="100%" alt="Kurocancer Banner" />
 
 <!-- ANIMATED TYPING TERMINAL -->
 <a href="https://github.com/kurocancer">
